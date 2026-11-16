@@ -350,7 +350,7 @@ MCP server for read-only analysis of spike-level brain-computer-interface record
 - 2026 · tags: swe ml · on no resume
 - https://github.com/happyc0der/ephys-mcp
 - stack: Python, MCP, NumPy, SciPy, pynwb, spikeinterface, Matplotlib, GitHub Actions
-- stats: 24 tools, 5 sources · PyPI + MCP Registry · 52 tests, CI
+- stats: 24 tools, 5 sources · PyPI + MCP Registry · 52 tests, CI · 1,000+ PyPI downloads in its first eight weeks
 - Python MCP server that lets an LLM analyze intracortical, spike-level brain-computer-interface recordings: 24 read-only tools over synthetic, local NWB, WAV, live Lab Streaming Layer and DANDI Archive sources, released as v0.5.1 on PyPI and the official MCP Registry.
 - Covers signal quality, threshold spike detection, firing rates, ridge and Kalman decoders scored on held-out data, trial-aligned PSTHs, geometry-aware spike sorting through spikeinterface, FALCON-style cross-session evaluation and GPFA written from the paper's equations in NumPy and SciPy, with figures returned inline as PNG.
 - Reference results on public data: ridge R² 0.50 for hand velocity on MC_Maze_Small, and on FALCON H1 a decoder that scores 0.43 on its own day and 0.07 one week later; 52 tests, 51 of them run with ruff in CI, a token-gated HTTP transport, no bundled third-party data and a CC0 license.
@@ -519,7 +519,7 @@ Typed Python library, local HTTP service and MCP server that read and write Garm
 - 2026 · tags: swe · on no resume
 - https://github.com/happyc0der/garmin-connect-api
 - stack: Python 3.12, FastAPI, FastMCP, pydantic, fit-tool, Typer, python-garminconnect, pytest
-- stats: 38 MCP tools, v0.3.2 on PyPI · 487 offline tests · Linux, macOS, Windows CI
+- stats: 38 MCP tools, v0.3.2 on PyPI · 487 offline tests · Linux, macOS, Windows CI · 1,300+ PyPI downloads in its first month
 - Read/write layer for Garmin Connect with one typed core and three faces: a Python library, a 43-operation FastAPI service and 38 MCP tools, all but four generated from its routes so the tools cannot drift from the API.
 - Uploads completed strength sessions, which Garmin's own developer program has never offered, as FIT files with set messages; the file serial is hashed from the session so an identical re-upload is reported as a duplicate, and the upload and later set corrections are verified live on my own account.
 - 487 offline tests against real Garmin payload shapes, the FIT round trip, the 1,527-entry exercise catalog and every MCP tool's output schema, run in CI on Linux, macOS and Windows; released as v0.3.2 on PyPI and the official MCP Registry, and listed in awesome-mcp-servers.

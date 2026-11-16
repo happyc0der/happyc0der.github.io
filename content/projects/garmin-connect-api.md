@@ -7,7 +7,7 @@ order: 21
 featured: false
 stack: [Python 3.12, FastAPI, FastMCP, pydantic, fit-tool, Typer, python-garminconnect, pytest]
 tags: [swe]
-stats: ["38 MCP tools, v0.3.2 on PyPI", "487 offline tests", "Linux, macOS, Windows CI"]
+stats: ["38 MCP tools, v0.3.2 on PyPI", "487 offline tests", "Linux, macOS, Windows CI", "1,300+ PyPI downloads in its first month"]
 bullets:
   - "Read/write layer for Garmin Connect with one typed core and three faces: a Python library, a 43-operation FastAPI service and 38 MCP tools, all but four generated from its routes so the tools cannot drift from the API."
   - "Uploads completed strength sessions, which Garmin's own developer program has never offered, as FIT files with set messages; the file serial is hashed from the session so an identical re-upload is reported as a duplicate, and the upload and later set corrections are verified live on my own account."

@@ -13,7 +13,7 @@ order: 13
 featured: false
 stack: [Python, MCP, NumPy, SciPy, pynwb, spikeinterface, Matplotlib, GitHub Actions]
 tags: [swe, ml]
-stats: ["24 tools, 5 sources", "PyPI + MCP Registry", "52 tests, CI"]
+stats: ["24 tools, 5 sources", "PyPI + MCP Registry", "52 tests, CI", "1,000+ PyPI downloads in its first eight weeks"]
 bullets:
   - "Python MCP server that lets an LLM analyze intracortical, spike-level brain-computer-interface recordings: 24 read-only tools over synthetic, local NWB, WAV, live Lab Streaming Layer and DANDI Archive sources, released as v0.5.1 on PyPI and the official MCP Registry."
   - "Covers signal quality, threshold spike detection, firing rates, ridge and Kalman decoders scored on held-out data, trial-aligned PSTHs, geometry-aware spike sorting through spikeinterface, FALCON-style cross-session evaluation and GPFA written from the paper's equations in NumPy and SciPy, with figures returned inline as PNG."
