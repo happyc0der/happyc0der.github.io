@@ -1,38 +1,10 @@
 {
  "github": {
   "login": "happyc0der",
-  "total_year": 4477,
-  "last_7": 245,
-  "streak": 46,
+  "total_year": 4503,
+  "last_7": 270,
+  "streak": 47,
   "days": [
-   [
-    "2025-11-23",
-    0
-   ],
-   [
-    "2025-11-24",
-    0
-   ],
-   [
-    "2025-11-25",
-    0
-   ],
-   [
-    "2025-11-26",
-    0
-   ],
-   [
-    "2025-11-27",
-    0
-   ],
-   [
-    "2025-11-28",
-    0
-   ],
-   [
-    "2025-11-29",
-    0
-   ],
    [
     "2025-11-30",
     0
@@ -1487,7 +1459,11 @@
    ],
    [
     "2026-11-28",
-    1
+    16
+   ],
+   [
+    "2026-11-29",
+    11
    ]
   ],
   "public_repos": 40,
@@ -1519,7 +1495,7 @@
    "VBScript": 528,
    "Julia": 21
   },
-  "updated": "2026-11-28T11:18:51.426Z"
+  "updated": "2026-11-29T11:18:12.507Z"
  },
  "overwatch": {
   "name": "DankAxon",
@@ -1536,24 +1512,24 @@
   "winrate": 58.84,
   "kda": 4.29,
   "hours": 131,
-  "updated": "2026-11-28T11:18:52.348Z"
+  "updated": "2026-11-29T11:18:13.313Z"
  },
  "pypi": {
   "packages": [
    {
     "name": "ephys-mcp",
-    "last_month": 151,
-    "last_week": 30,
-    "total": 1108
+    "last_month": 152,
+    "last_week": 22,
+    "total": 1114
    },
    {
     "name": "garmin-connect-api",
-    "last_month": 510,
-    "last_week": 71,
-    "total": 1513
+    "last_month": 391,
+    "last_week": 91,
+    "total": 1554
    }
   ],
-  "updated": "2026-11-27T11:19:06.825Z"
+  "updated": "2026-11-29T11:18:14.644Z"
  },
  "connectiq": {
   "apps": [
@@ -1567,7 +1543,7 @@
     "version": "1.0"
    }
   ],
-  "updated": "2026-11-28T11:18:53.777Z"
+  "updated": "2026-11-29T11:18:14.963Z"
  },
  "uptime": {
   "sites": [
@@ -1575,10 +1551,10 @@
     "name": "TideFit",
     "url": "https://tide-fit.vercel.app",
     "last": {
-     "at": "2026-11-28T11:18:56.239Z",
+     "at": "2026-11-29T11:18:17.369Z",
      "ok": true,
      "status": 200,
-     "ms": 2462
+     "ms": 2406
     },
     "history": [
      {
@@ -1874,13 +1850,19 @@
       "ok": true,
       "status": 200,
       "ms": 2462
+     },
+     {
+      "at": "2026-11-29T11:18:17.369Z",
+      "ok": true,
+      "status": 200,
+      "ms": 2406
      }
     ],
-    "up": 49,
-    "checks": 49
+    "up": 50,
+    "checks": 50
    }
   ],
-  "updated": "2026-11-28T11:18:56.239Z"
+  "updated": "2026-11-29T11:18:17.370Z"
  },
  "codeforces": {
   "handle": "Keshav_Rajput",
@@ -1888,7 +1870,7 @@
   "max_rating": 1381,
   "rank": "pupil",
   "contests": 33,
-  "updated": "2026-11-28T11:18:52.769Z"
+  "updated": "2026-11-29T11:18:13.699Z"
  },
  "leetcode": {
   "username": "ancapMonke",
@@ -1898,7 +1880,7 @@
   "hard": 109,
   "contest_rating": null,
   "contests": null,
-  "updated": "2026-11-28T11:18:53.024Z"
+  "updated": "2026-11-29T11:18:13.982Z"
  },
  "typeracer": {
   "user": "lmao_keke",
@@ -1907,6 +1889,6 @@
   "best_wpm": 120,
   "cert_wpm": 90,
   "races": 2444,
-  "updated": "2026-11-28T11:18:56.990Z"
+  "updated": "2026-11-29T11:18:17.611Z"
  }
 }
