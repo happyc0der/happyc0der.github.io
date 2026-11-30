@@ -319,16 +319,20 @@
      "output": 651695
     },
     "2026-11-29": {
-     "total": 116558371,
-     "output": 220743
+     "total": 352430515,
+     "output": 821247
+    },
+    "2026-11-30": {
+     "total": 127387423,
+     "output": 267848
     }
    },
-   "updated": "2026-11-29T11:15:16.879Z",
+   "updated": "2026-11-30T11:15:19.637Z",
    "projects": {
-    "other": 20074408129,
+    "other": 20353046543,
     "forgelog": 1723493902,
     "portfolio": 1767136975,
-    "mldsa-auth": 9909462104,
+    "mldsa-auth": 9991736904,
     "hawk-signature-study": 15541878,
     "bandits": 59484214,
     "ssgd-momentum": 16584305,
@@ -351,22 +355,22 @@
     "kaggle-s6e9": 156899403,
     "ledger": 285577572,
     "localagent": 436405673,
-    "trading-agent": 636859579,
+    "trading-agent": 639205932,
     "trafficflowbench": 679964287,
     "portfolio-pulse": 380353746
    },
    "models": {
     "claude-opus-5": 9182914644,
     "claude-fable-5-1": 2769245387,
-    "claude-opus-5-5": 25758049643,
+    "claude-opus-5-5": 26035903816,
     "claude-sonnet-5": 196218944,
     "claude-opus-4-8": 201381982,
     "claude-haiku-4-5": 5480915,
     "claude-haiku-5-5": 418617,
     "claude-sonnet-5-5": 31632804,
     "claude-opus-4-6": 719495,
-    "claude-fable-5-2": 2044837118,
-    "claude-mythos-5-2": 2637021530
+    "claude-fable-5-2": 2047967712,
+    "claude-mythos-5-2": 2719296330
    }
   },
   "msi": {
@@ -636,28 +640,32 @@
      "output": 6747538
     },
     "2026-11-29": {
-     "total": 1483282238,
-     "output": 5178734
+     "total": 5638059718,
+     "output": 19322351
+    },
+    "2026-11-30": {
+     "total": 1609370533,
+     "output": 4606452
     }
    },
-   "updated": "2026-11-29T11:16:33.927Z",
+   "updated": "2026-11-30T11:17:56.493Z",
    "projects": {
-    "other": 31801669804,
-    "slopify": 1399245984,
+    "other": 37560111443,
+    "slopify": 1404952358,
     "gtnh-agent": 5065393358,
     "tfwr-speedrun": 196648103,
     "creditmap": 455082549
    },
    "models": {
-    "claude-opus-5-5": 34387884404,
+    "claude-opus-5-5": 40151782603,
     "claude-haiku-4-5": 238463,
     "claude-sonnet-5-5": 383932289,
     "claude-fable-5-1": 1820124955,
-    "claude-haiku-5-5": 4151315,
+    "claude-haiku-5-5": 4401129,
     "claude-fable-5-2": 2316979123,
     "claude-opus-4-8": 3762769
    }
   }
  },
- "updated": "2026-11-29T11:16:35.351Z"
+ "updated": "2026-11-30T11:17:58.133Z"
 }
