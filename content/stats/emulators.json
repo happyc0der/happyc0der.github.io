@@ -1,22 +1,7 @@
 {
- "updated": "2026-11-30T11:19:31.517Z",
+ "updated": "2026-12-01T11:18:16.778Z",
  "machine": "MSI",
  "emulators": [
-  {
-   "name": "RPCS3",
-   "platform": "PlayStation 3",
-   "games": 4
-  },
-  {
-   "name": "PPSSPP",
-   "platform": "PSP",
-   "games": 18
-  },
-  {
-   "name": "Xenia",
-   "platform": "Xbox 360",
-   "games": 1
-  },
   {
    "name": "Cemu",
    "platform": "Wii U",
