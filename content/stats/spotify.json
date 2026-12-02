@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:18:03.479Z",
+ "updated": "2026-12-02T11:18:22.697Z",
  "artists": [
   {
    "name": "Laufey",
@@ -14,29 +14,24 @@
    "url": "https://open.spotify.com/artist/53A0W3U0s8diEn9RhXQhVz"
   },
   {
-   "name": "Red Hot Chili Peppers",
-   "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+   "name": "Beach Vacation",
+   "url": "https://open.spotify.com/artist/5r5uCVk3IIzm2jdfGDpl8C"
   },
   {
-   "name": "Darksoft",
-   "url": "https://open.spotify.com/artist/5pD33SUgX5GQ8NvqZ6IdeE"
+   "name": "Stray Fossa",
+   "url": "https://open.spotify.com/artist/5UuvCjt4c4BvzGwK4W0ipD"
   }
  ],
  "tracks": [
-  {
-   "name": "Ki",
-   "artist": "C418",
-   "url": "https://open.spotify.com/track/4IX21gApFLNpDxYHaXOuex"
-  },
   {
    "name": "Sometimes I Get Emotional",
    "artist": "After Louise",
    "url": "https://open.spotify.com/track/7uAD2mlombVXT7JsZ3yexr"
   },
   {
-   "name": "Midnight City",
-   "artist": "M83",
-   "url": "https://open.spotify.com/track/3eJYsyo7X23vNcLR8dzFIn"
+   "name": "Ki",
+   "artist": "C418",
+   "url": "https://open.spotify.com/track/4IX21gApFLNpDxYHaXOuex"
   },
   {
    "name": "Tek It",
@@ -47,6 +42,11 @@
    "name": "Aria Math",
    "artist": "C418",
    "url": "https://open.spotify.com/track/6VK8OMA2FhX4KoS3QCH7rL"
+  },
+  {
+   "name": "Nobody Else",
+   "artist": "Haven",
+   "url": "https://open.spotify.com/track/2KPZkOawYOjB0LCY6pcTrx"
   }
  ]
 }

@@ -856,17 +856,32 @@
    "sleep_score": 87
   },
   "2026-12-01": {
-   "steps": 107,
-   "distance_m": 87,
+   "steps": 3631,
+   "distance_m": 2968,
+   "floors": 0,
+   "active_kcal": 25,
+   "intensity_min": 0,
+   "resting_hr": 58,
+   "stress": 29,
+   "body_battery_high": 73,
+   "hrv": 73,
+   "hrv_status": "BALANCED",
+   "readiness": 89,
+   "sleep_s": 19200,
+   "sleep_score": 78
+  },
+  "2026-12-02": {
+   "steps": 22,
+   "distance_m": 18,
    "floors": 0,
    "active_kcal": 0,
    "intensity_min": 0,
    "resting_hr": 60,
-   "stress": 31,
-   "body_battery_high": 22,
+   "stress": 26,
+   "body_battery_high": 20,
    "hrv": null,
    "hrv_status": null,
-   "readiness": 94,
+   "readiness": null,
    "sleep_s": null,
    "sleep_score": null
   }
@@ -1538,7 +1553,7 @@
    "calories": 148
   }
  ],
- "updated": "2026-12-01T11:16:43.029Z",
+ "updated": "2026-12-02T11:16:42.274Z",
  "records": {
   "farthest_run_m": {
    "value": 3045,
