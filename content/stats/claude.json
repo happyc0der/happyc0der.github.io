@@ -339,13 +339,17 @@
      "output": 238579
     },
     "2026-12-04": {
-     "total": 19534119,
-     "output": 19028
+     "total": 48780295,
+     "output": 64532
+    },
+    "2026-12-05": {
+     "total": 9669679,
+     "output": 14945
     }
    },
-   "updated": "2026-12-04T11:15:18.361Z",
+   "updated": "2026-12-05T11:15:18.094Z",
    "projects": {
-    "other": 20567018417,
+    "other": 20605546322,
     "forgelog": 1707196938,
     "portfolio": 1767136975,
     "mldsa-auth": 10096236308,
@@ -672,28 +676,32 @@
      "output": 6554146
     },
     "2026-12-04": {
-     "total": 1726164,
-     "output": 2988
+     "total": 148939341,
+     "output": 244081
+    },
+    "2026-12-05": {
+     "total": 2236217,
+     "output": 2593
     }
    },
-   "updated": "2026-12-04T11:16:34.846Z",
+   "updated": "2026-12-05T11:16:32.570Z",
    "projects": {
-    "other": 40079983613,
-    "slopify": 1417849076,
+    "other": 40218628399,
+    "slopify": 1428653684,
     "gtnh-agent": 5065393358,
     "tfwr-speedrun": 196648103,
     "creditmap": 455082549
    },
    "models": {
-    "claude-opus-5-5": 42224610525,
+    "claude-opus-5-5": 42373998053,
     "claude-haiku-4-5": 238463,
     "claude-sonnet-5-5": 383932289,
     "claude-fable-5-1": 1820124955,
-    "claude-haiku-5-5": 5327550,
+    "claude-haiku-5-5": 5389416,
     "claude-fable-5-2": 2316979123,
     "claude-opus-4-8": 3762769
    }
   }
  },
- "updated": "2026-12-04T11:16:36.355Z"
+ "updated": "2026-12-05T11:16:34.004Z"
 }
