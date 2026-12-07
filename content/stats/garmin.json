@@ -165,21 +165,6 @@
    "sleep_s": 21240,
    "sleep_score": 77
   },
-  "2026-10-07": {
-   "steps": 8637,
-   "distance_m": 6995,
-   "floors": 7,
-   "active_kcal": 219,
-   "intensity_min": 0,
-   "resting_hr": 49,
-   "stress": 33,
-   "body_battery_high": 72,
-   "hrv": 86,
-   "hrv_status": "BALANCED",
-   "readiness": 74,
-   "sleep_s": 18720,
-   "sleep_score": 76
-  },
   "2026-10-19": {
    "steps": 3608,
    "distance_m": 2958,
@@ -901,14 +886,29 @@
    "sleep_score": 78
   },
   "2026-12-06": {
-   "steps": 98,
-   "distance_m": 92,
-   "floors": 0,
-   "active_kcal": 0,
+   "steps": 15855,
+   "distance_m": 12854,
+   "floors": 29.61253,
+   "active_kcal": 368,
    "intensity_min": 0,
-   "resting_hr": 55,
-   "stress": 14,
-   "body_battery_high": 43,
+   "resting_hr": 53,
+   "stress": 27,
+   "body_battery_high": 88,
+   "hrv": 74,
+   "hrv_status": "BALANCED",
+   "readiness": 82,
+   "sleep_s": 20280,
+   "sleep_score": 78
+  },
+  "2026-12-07": {
+   "steps": null,
+   "distance_m": null,
+   "floors": null,
+   "active_kcal": null,
+   "intensity_min": null,
+   "resting_hr": null,
+   "stress": null,
+   "body_battery_high": null,
    "hrv": null,
    "hrv_status": null,
    "readiness": null,
@@ -1583,7 +1583,7 @@
    "calories": 148
   }
  ],
- "updated": "2026-12-06T11:16:45.343Z",
+ "updated": "2026-12-07T11:16:51.824Z",
  "records": {
   "farthest_run_m": {
    "value": 3045,
