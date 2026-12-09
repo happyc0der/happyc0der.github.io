@@ -353,9 +353,13 @@
     "2026-12-07": {
      "total": 4600691,
      "output": 19624
+    },
+    "2026-12-09": {
+     "total": 286035378,
+     "output": 3154433
     }
    },
-   "updated": "2026-12-08T11:15:17.822Z",
+   "updated": "2026-12-09T11:15:18.337Z",
    "projects": {
     "other": 20679941257,
     "forgelog": 1707196938,
@@ -383,7 +387,7 @@
     "kaggle-s6e9": 156899403,
     "ledger": 285577572,
     "localagent": 436405673,
-    "trading-agent": 639205932,
+    "trading-agent": 920591017,
     "trafficflowbench": 658584112,
     "portfolio-pulse": 380353746
    },
@@ -397,7 +401,7 @@
     "claude-haiku-5-5": 418617,
     "claude-sonnet-5-5": 31632804,
     "claude-opus-4-6": 719495,
-    "claude-fable-5-2": 2047967712,
+    "claude-fable-5-2": 2268377925,
     "claude-mythos-5-2": 2828491822
    }
   },
@@ -700,20 +704,24 @@
      "output": 37950
     },
     "2026-12-08": {
-     "total": 1867413,
-     "output": 2354
+     "total": 11948122,
+     "output": 28492
+    },
+    "2026-12-09": {
+     "total": 1917579,
+     "output": 2330
     }
    },
-   "updated": "2026-12-08T11:16:49.917Z",
+   "updated": "2026-12-09T11:16:33.789Z",
    "projects": {
-    "other": 42420775175,
-    "slopify": 1437615384,
+    "other": 42428638919,
+    "slopify": 1441749928,
     "gtnh-agent": 5065393358,
     "tfwr-speedrun": 196648103,
     "creditmap": 455082549
    },
    "models": {
-    "claude-opus-5-5": 44585106529,
+    "claude-opus-5-5": 44597104817,
     "claude-haiku-4-5": 238463,
     "claude-sonnet-5-5": 383932289,
     "claude-fable-5-1": 1820124955,
@@ -723,5 +731,5 @@
    }
   }
  },
- "updated": "2026-12-08T11:16:51.677Z"
+ "updated": "2026-12-09T11:16:35.289Z"
 }
