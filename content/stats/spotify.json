@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-11T11:18:21.720Z",
+ "updated": "2026-12-15T11:19:10.451Z",
  "artists": [
+  {
+   "name": "C418",
+   "url": "https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx"
+  },
   {
    "name": "Laufey",
    "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
@@ -8,10 +12,6 @@
   {
    "name": "Keane",
    "url": "https://open.spotify.com/artist/53A0W3U0s8diEn9RhXQhVz"
-  },
-  {
-   "name": "C418",
-   "url": "https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx"
   },
   {
    "name": "Beach Vacation",
