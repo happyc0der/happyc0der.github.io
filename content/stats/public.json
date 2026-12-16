@@ -1,9 +1,9 @@
 {
  "github": {
   "login": "happyc0der",
-  "total_year": 4596,
-  "last_7": 30,
-  "streak": 62,
+  "total_year": 4597,
+  "last_7": 21,
+  "streak": 63,
   "days": [
    [
     "2025-12-14",
@@ -1471,6 +1471,10 @@
    ],
    [
     "2026-12-15",
+    1
+   ],
+   [
+    "2026-12-16",
     0
    ]
   ],
@@ -1504,7 +1508,7 @@
    "VBScript": 528,
    "Julia": 21
   },
-  "updated": "2026-12-15T11:19:21.564Z"
+  "updated": "2026-12-16T11:19:09.455Z"
  },
  "overwatch": {
   "name": "DankAxon",
@@ -1552,7 +1556,7 @@
     "version": "1.0"
    }
   ],
-  "updated": "2026-12-15T11:19:31.643Z"
+  "updated": "2026-12-16T11:19:30.898Z"
  },
  "uptime": {
   "sites": [
@@ -1560,18 +1564,12 @@
     "name": "TideFit",
     "url": "https://tide-fit.vercel.app",
     "last": {
-     "at": "2026-12-15T11:19:34.230Z",
+     "at": "2026-12-16T11:19:33.331Z",
      "ok": true,
      "status": 200,
-     "ms": 2587
+     "ms": 2433
     },
     "history": [
-     {
-      "at": "2026-10-19T10:16:47.477Z",
-      "ok": true,
-      "status": 200,
-      "ms": 2382
-     },
      {
       "at": "2026-10-19T14:50:18.957Z",
       "ok": true,
@@ -1925,13 +1923,19 @@
       "ok": true,
       "status": 200,
       "ms": 2587
+     },
+     {
+      "at": "2026-12-16T11:19:33.331Z",
+      "ok": true,
+      "status": 200,
+      "ms": 2433
      }
     ],
     "up": 60,
     "checks": 60
    }
   ],
-  "updated": "2026-12-15T11:19:34.230Z"
+  "updated": "2026-12-16T11:19:33.331Z"
  },
  "codeforces": {
   "handle": "Keshav_Rajput",
@@ -1939,7 +1943,7 @@
   "max_rating": 1381,
   "rank": "pupil",
   "contests": 33,
-  "updated": "2026-12-15T11:19:29.536Z"
+  "updated": "2026-12-16T11:19:29.786Z"
  },
  "leetcode": {
   "username": "ancapMonke",
@@ -1949,7 +1953,7 @@
   "hard": 109,
   "contest_rating": null,
   "contests": null,
-  "updated": "2026-12-15T11:19:29.799Z"
+  "updated": "2026-12-16T11:19:30.074Z"
  },
  "typeracer": {
   "user": "lmao_keke",
@@ -1958,6 +1962,6 @@
   "best_wpm": 120,
   "cert_wpm": 90,
   "races": 2444,
-  "updated": "2026-12-15T11:19:34.700Z"
+  "updated": "2026-12-16T11:19:33.579Z"
  }
 }
