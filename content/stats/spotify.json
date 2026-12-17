@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:18:59.289Z",
+ "updated": "2026-12-17T11:19:12.070Z",
  "artists": [
   {
    "name": "C418",
@@ -34,14 +34,14 @@
    "url": "https://open.spotify.com/track/4IX21gApFLNpDxYHaXOuex"
   },
   {
-   "name": "Tek It",
-   "artist": "Cafuné",
-   "url": "https://open.spotify.com/track/751srcHf5tUqcEa9pRCQwP"
-  },
-  {
    "name": "Aria Math",
    "artist": "C418",
    "url": "https://open.spotify.com/track/6VK8OMA2FhX4KoS3QCH7rL"
+  },
+  {
+   "name": "Tek It",
+   "artist": "Cafuné",
+   "url": "https://open.spotify.com/track/751srcHf5tUqcEa9pRCQwP"
   },
   {
    "name": "Nobody Else",
