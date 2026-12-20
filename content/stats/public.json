@@ -1,38 +1,10 @@
 {
  "github": {
   "login": "happyc0der",
-  "total_year": 4606,
-  "last_7": 12,
-  "streak": 67,
+  "total_year": 4660,
+  "last_7": 55,
+  "streak": 68,
   "days": [
-   [
-    "2025-12-14",
-    0
-   ],
-   [
-    "2025-12-15",
-    0
-   ],
-   [
-    "2025-12-16",
-    0
-   ],
-   [
-    "2025-12-17",
-    0
-   ],
-   [
-    "2025-12-18",
-    0
-   ],
-   [
-    "2025-12-19",
-    0
-   ],
-   [
-    "2025-12-20",
-    0
-   ],
    [
     "2025-12-21",
     0
@@ -1211,7 +1183,7 @@
    ],
    [
     "2026-10-11",
-    10
+    13
    ],
    [
     "2026-10-12",
@@ -1243,7 +1215,7 @@
    ],
    [
     "2026-10-19",
-    122
+    129
    ],
    [
     "2026-10-20",
@@ -1487,30 +1459,34 @@
    ],
    [
     "2026-12-19",
-    1
+    42
+   ],
+   [
+    "2026-12-20",
+    3
    ]
   ],
   "public_repos": 42,
-  "stars": 12,
+  "stars": 11,
   "merged_prs": 43,
   "languages": {
-   "Python": 7899081,
+   "Python": 7946922,
    "TypeScript": 5812158,
-   "C": 3603667,
-   "C++": 3382549,
+   "C": 3762098,
+   "C++": 3423169,
    "Kotlin": 1697770,
-   "JavaScript": 1475196,
+   "JavaScript": 1479830,
    "HTML": 825586,
    "Jupyter Notebook": 765672,
-   "Shell": 661256,
+   "Shell": 731925,
    "Cuda": 572784,
-   "CMake": 262443,
+   "CMake": 270753,
    "CSS": 200849,
    "Monkey C": 94742,
    "C#": 72524,
    "Astro": 67463,
+   "PowerShell": 62299,
    "TeX": 57237,
-   "PowerShell": 53225,
    "HLSL": 8869,
    "Lean": 7413,
    "Makefile": 7049,
@@ -1520,7 +1496,7 @@
    "VBScript": 528,
    "Julia": 21
   },
-  "updated": "2026-12-19T11:19:20.842Z"
+  "updated": "2026-12-20T11:16:48.873Z"
  },
  "overwatch": {
   "name": "DankAxon",
@@ -1533,28 +1509,28 @@
     "tier": 2
    }
   ],
-  "games": 867,
-  "winrate": 59.63,
-  "kda": 4.25,
-  "hours": 120,
-  "updated": "2026-12-19T11:19:24.100Z"
+  "games": 872,
+  "winrate": 59.4,
+  "kda": 4.23,
+  "hours": 121,
+  "updated": "2026-12-20T11:16:52.772Z"
  },
  "pypi": {
   "packages": [
    {
     "name": "ephys-mcp",
-    "last_month": 138,
-    "last_week": 36,
-    "total": 1212
+    "last_month": 144,
+    "last_week": 44,
+    "total": 1222
    },
    {
     "name": "garmin-connect-api",
-    "last_month": 239,
-    "last_week": 33,
-    "total": 1657
+    "last_month": 219,
+    "last_week": 35,
+    "total": 1661
    }
   ],
-  "updated": "2026-12-19T11:19:25.375Z"
+  "updated": "2026-12-20T11:16:54.086Z"
  },
  "connectiq": {
   "apps": [
@@ -1568,7 +1544,7 @@
     "version": "1.0"
    }
   ],
-  "updated": "2026-12-19T11:19:25.821Z"
+  "updated": "2026-12-20T11:16:54.523Z"
  },
  "uptime": {
   "sites": [
@@ -1576,18 +1552,12 @@
     "name": "TideFit",
     "url": "https://tide-fit.vercel.app",
     "last": {
-     "at": "2026-12-19T11:19:28.072Z",
+     "at": "2026-12-20T11:16:56.963Z",
      "ok": true,
      "status": 200,
-     "ms": 2251
+     "ms": 2433
     },
     "history": [
-     {
-      "at": "2026-10-20T12:21:35.488Z",
-      "ok": true,
-      "status": 200,
-      "ms": 1852
-     },
      {
       "at": "2026-10-20T12:26:06.617Z",
       "ok": true,
@@ -1941,13 +1911,19 @@
       "ok": true,
       "status": 200,
       "ms": 2251
+     },
+     {
+      "at": "2026-12-20T11:16:56.963Z",
+      "ok": true,
+      "status": 200,
+      "ms": 2433
      }
     ],
     "up": 60,
     "checks": 60
    }
   ],
-  "updated": "2026-12-19T11:19:28.072Z"
+  "updated": "2026-12-20T11:16:56.963Z"
  },
  "codeforces": {
   "handle": "Keshav_Rajput",
@@ -1955,7 +1931,7 @@
   "max_rating": 1381,
   "rank": "pupil",
   "contests": 33,
-  "updated": "2026-12-19T11:19:24.512Z"
+  "updated": "2026-12-20T11:16:53.083Z"
  },
  "leetcode": {
   "username": "ancapMonke",
@@ -1965,7 +1941,7 @@
   "hard": 109,
   "contest_rating": null,
   "contests": null,
-  "updated": "2026-12-19T11:19:24.749Z"
+  "updated": "2026-12-20T11:16:53.352Z"
  },
  "typeracer": {
   "user": "lmao_keke",
@@ -1974,6 +1950,6 @@
   "best_wpm": 120,
   "cert_wpm": 90,
   "races": 2444,
-  "updated": "2026-12-19T11:19:28.270Z"
+  "updated": "2026-12-20T11:16:57.180Z"
  }
 }

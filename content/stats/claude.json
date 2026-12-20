@@ -391,9 +391,9 @@
      "output": 19700
     }
    },
-   "updated": "2026-12-19T11:15:17.716Z",
+   "updated": "2026-12-20T11:15:06.783Z",
    "projects": {
-    "other": 21611895415,
+    "other": 21632832279,
     "forgelog": 1707196938,
     "portfolio": 1767136975,
     "mldsa-auth": 10096236308,
@@ -410,7 +410,7 @@
     "gemma-swe-agent": 835597652,
     "gridsentry": 94628688,
     "infoviz": 4843645,
-    "atlas-engine": 3556278752,
+    "atlas-engine": 3535341888,
     "biohub-cell-tracking": 116939883,
     "otp-pad-allocation": 70515009,
     "doom-ports": 278434685,
@@ -784,7 +784,7 @@
      "output": 2579
     }
    },
-   "updated": "2026-12-19T11:17:41.752Z",
+   "updated": "2026-12-20T11:15:10.295Z",
    "projects": {
     "other": 44822477351,
     "slopify": 1470520706,
@@ -803,5 +803,5 @@
    }
   }
  },
- "updated": "2026-12-19T11:17:43.143Z"
+ "updated": "2026-12-20T11:15:11.607Z"
 }
