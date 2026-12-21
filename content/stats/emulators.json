@@ -1,11 +1,5 @@
 {
- "updated": "2026-12-20T11:16:38.161Z",
+ "updated": "2026-12-21T11:16:47.397Z",
  "machine": "MSI",
- "emulators": [
-  {
-   "name": "Cemu",
-   "platform": "Wii U",
-   "games": 0
-  }
- ]
+ "emulators": []
 }
