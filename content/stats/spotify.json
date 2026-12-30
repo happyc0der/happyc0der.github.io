@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:16:54.615Z",
+ "updated": "2026-12-30T11:16:52.262Z",
  "artists": [
   {
    "name": "C418",
@@ -10,16 +10,16 @@
    "url": "https://open.spotify.com/artist/5r5uCVk3IIzm2jdfGDpl8C"
   },
   {
-   "name": "Cal in Red",
-   "url": "https://open.spotify.com/artist/3dXBDrVfLai40505fF4HH1"
+   "name": "P.T. Adamczyk",
+   "url": "https://open.spotify.com/artist/27VhXJzIph9c75cBh1e8XM"
   },
   {
-   "name": "Clear Coast",
-   "url": "https://open.spotify.com/artist/58UapvdMDXRAObkMvp4Ree"
+   "name": "Marcin Przybyłowicz",
+   "url": "https://open.spotify.com/artist/07vycW8ICLf5hKb22PFWXw"
   },
   {
-   "name": "Stray Fossa",
-   "url": "https://open.spotify.com/artist/5UuvCjt4c4BvzGwK4W0ipD"
+   "name": "jacal",
+   "url": "https://open.spotify.com/artist/1kgoGhvV1nEGVHFhY4VbcH"
   }
  ],
  "tracks": [
@@ -27,11 +27,6 @@
    "name": "aruarian dance",
    "artist": "Nujabes",
    "url": "https://open.spotify.com/track/4sUTagdmyuyAxd7RvbygpQ"
-  },
-  {
-   "name": "Sometimes I Get Emotional",
-   "artist": "After Louise",
-   "url": "https://open.spotify.com/track/7uAD2mlombVXT7JsZ3yexr"
   },
   {
    "name": "Innocence",
@@ -47,6 +42,11 @@
    "name": "why do i always take things so close to heart",
    "artist": "kaisexistence?",
    "url": "https://open.spotify.com/track/1LzlBDhOQlpN2Djlg6yDQG"
+  },
+  {
+   "name": "Mice on Venus",
+   "artist": "C418",
+   "url": "https://open.spotify.com/track/1gXIOLjnh36fww7bdZ1NhK"
   }
  ]
 }
