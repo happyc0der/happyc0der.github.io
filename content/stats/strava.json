@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:15:11.157Z",
+ "updated": "2027-01-01T11:15:12.464Z",
  "ytd_run": {
   "count": 0,
   "distance_km": 0,
@@ -7,10 +7,10 @@
   "elevation_m": 0
  },
  "ytd_ride": {
-  "count": 6,
-  "distance_km": 58.3,
-  "moving_h": 4.5,
-  "elevation_m": 195
+  "count": 0,
+  "distance_km": 0,
+  "moving_h": 0,
+  "elevation_m": 0
  },
  "all_run": {
   "count": 3,
