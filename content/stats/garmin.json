@@ -1,20 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "steps": 9724,
-   "distance_m": 7908,
-   "floors": 12,
-   "active_kcal": 225,
-   "intensity_min": 0,
-   "resting_hr": 58,
-   "stress": 47,
-   "body_battery_high": 23,
-   "hrv": 46,
-   "hrv_status": "LOW",
-   "readiness": 17,
-   "sleep_s": 22620,
-   "sleep_score": 47
-  },
   "2026-11-03": {
    "steps": null,
    "distance_m": null,
@@ -901,23 +886,38 @@
    "sleep_score": 89
   },
   "2027-01-01": {
-   "steps": 1760,
-   "distance_m": 1425,
+   "steps": 5013,
+   "distance_m": 4086,
    "floors": 2.51575,
-   "active_kcal": 83,
+   "active_kcal": 157,
    "intensity_min": 0,
    "resting_hr": 59,
-   "stress": 80,
-   "body_battery_high": 5,
+   "stress": 47,
+   "body_battery_high": 17,
+   "hrv": 37,
+   "hrv_status": "BALANCED",
+   "readiness": 44,
+   "sleep_s": 18660,
+   "sleep_score": 45
+  },
+  "2027-01-02": {
+   "steps": null,
+   "distance_m": null,
+   "floors": null,
+   "active_kcal": null,
+   "intensity_min": null,
+   "resting_hr": null,
+   "stress": null,
+   "body_battery_high": null,
    "hrv": null,
    "hrv_status": null,
-   "readiness": null,
+   "readiness": 66,
    "sleep_s": null,
    "sleep_score": null
   }
  },
  "activities": [],
- "updated": "2027-01-01T11:15:11.791Z",
+ "updated": "2027-01-02T11:15:08.079Z",
  "records": {
   "farthest_run_m": {
    "value": 3045,
